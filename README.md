@@ -3,7 +3,7 @@
 
 ```
 ARTuro-site/
-├── index.html                  ← HTML structure lang (may section comments)
+├── index.html                 
 ├── css/
 │   ├── 01-base.css             ← colors, reveal animations, nav, preloader, lightbox
 │   ├── 02-icons.css            ← maliliit na icon masks
