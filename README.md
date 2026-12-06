@@ -1,6 +1,5 @@
 # ARTuro: Design with Art, Code with Heart
 
-Buksan ang `index.html` sa browser (kailangan ng internet para sa Tailwind CDN at Google Fonts).
 
 ```
 ARTuro-site/
@@ -31,4 +30,3 @@ ARTuro-site/
     ├── mockups/  brand-post/  poster/  products/  zodiac/
 ```
 
-Mahalaga: huwag baguhin ang pagkakasunod ng `<script>` tags sa dulo ng `index.html`.
